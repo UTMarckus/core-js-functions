@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Core JS Objects",
   "main": "index.js",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "test": "npm run lint && mocha",
     "lint": "node node_modules/eslint/bin/eslint.js ./src",
